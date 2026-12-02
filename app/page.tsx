@@ -44,7 +44,7 @@ export default function Home() {
         <div className="mt-8 flex w-full flex-col gap-3">
           <Link
             href="/login"
-            className="rounded-[4px] bg-[var(--color-court)] px-4 py-2.5 text-center font-display text-base font-semibold uppercase tracking-wide text-[#1a1206] transition-colors hover:bg-[var(--color-court-strong)]"
+            className="rounded-[4px] bg-[var(--color-court)] px-4 py-2.5 text-center font-display text-base font-semibold uppercase tracking-wide text-[var(--color-on-court)] transition-colors hover:bg-[var(--color-court-strong)]"
           >
             Sign in
           </Link>
