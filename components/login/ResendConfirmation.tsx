@@ -48,7 +48,7 @@ export function ResendConfirmation() {
         <button
           type="submit"
           disabled={isPending}
-          className="whitespace-nowrap rounded-[4px] bg-[var(--color-court)] px-3 py-2 text-sm font-semibold text-[#1a1206] hover:bg-[var(--color-court-strong)] disabled:opacity-60"
+          className="whitespace-nowrap rounded-[4px] bg-[var(--color-court)] px-3 py-2 text-sm font-semibold text-[var(--color-on-court)] hover:bg-[var(--color-court-strong)] disabled:opacity-60"
         >
           {isPending ? "Sending…" : "Resend"}
         </button>
