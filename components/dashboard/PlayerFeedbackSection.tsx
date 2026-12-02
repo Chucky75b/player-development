@@ -17,7 +17,7 @@ const inputClass =
   "w-full rounded-[4px] border border-[var(--color-line-default)] bg-[var(--color-surface-2)] px-3 py-2 text-sm text-[var(--color-ink-primary)] outline-none focus:border-[var(--color-court)]";
 
 const btnPrimary =
-  "rounded-[4px] bg-[var(--color-court)] px-3 py-1.5 text-xs font-semibold uppercase tracking-wide text-[#1a1206] hover:bg-[var(--color-court-strong)] disabled:opacity-60";
+  "rounded-[4px] bg-[var(--color-court)] px-3 py-1.5 text-xs font-semibold uppercase tracking-wide text-[var(--color-on-court)] hover:bg-[var(--color-court-strong)] disabled:opacity-60";
 
 const btnGhost =
   "rounded-[4px] border border-[var(--color-line-default)] px-3 py-1.5 text-xs text-[var(--color-ink-secondary)] hover:border-[var(--color-line-strong)] hover:text-[var(--color-ink-primary)] disabled:opacity-60";
