@@ -2,31 +2,32 @@
 @import "tailwindcss";
 
 @theme {
-  /* Superfici — "palestra di sera": charcoal-navy, non nero puro */
-  --color-surface-0: #10131a;
-  --color-surface-1: #161a23;
-  --color-surface-2: #1d222d;
-  --color-surface-3: #262c3a;
+  /* Surfaces */
+  --color-surface-0: #f5f4f0;
+  --color-surface-1: #ffffff;
+  --color-surface-2: #f0eee9;
+  --color-surface-3: #e6e3dc;
 
-  /* Testo */
-  --color-ink-primary: #eef0f4;
-  --color-ink-secondary: #a6adbb;
-  --color-ink-tertiary: #6f7686;
-  --color-ink-muted: #4a5061;
+  /* Text */
+  --color-ink-primary: #12151c;
+  --color-ink-secondary: #3a4150;
+  --color-ink-tertiary: #535a69;
+  --color-ink-muted: #686e7d;
 
-  /* Bordi */
-  --color-line-soft: #232935;
-  --color-line-default: #2e3543;
-  --color-line-strong: #3c4457;
+  /* Lines */
+  --color-line-soft: #ebe8e1;
+  --color-line-default: #d8d3c9;
+  --color-line-strong: #b3ac9f;
 
-  /* Accento unico — legno di parquet / luce del tabellone */
-  --color-court: #cf8b3c;
-  --color-court-soft: #cf8b3c26;
-  --color-court-strong: #e6a556;
+  /* Accents */
+  --color-court: #9c5a12;
+  /* --color-court-soft: #cf8b3c26; */
+  --color-court-strong: #7f480c;
+  --color-on-court: #ffffff;
 
   /* Semantico */
-  --color-danger: #d96a5a;
-  --color-success: #6fae7f;
+  --color-danger: #b3261e;
+  --color-success: #2e7d4a;
 
   --font-display: "Big Shoulders Display", "Arial Narrow", sans-serif;
   --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
